@@ -1,6 +1,6 @@
 # Mi Primer Proyecto
 
-Este es un projecto de ejemplo para aprender a usar GitHub.
+Este es un proyecto de ejemplo para aprender a usar GitHub.
 
 ## Que hace este proyecto
 
